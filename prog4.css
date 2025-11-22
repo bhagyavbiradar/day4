@@ -1,0 +1,19 @@
+.box{
+    /* width: 150px;
+    height: 150px; */
+    background-color: lightcoral;
+    border: 10px solid black;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 4cm;
+}
+.container{
+    display: grid;
+    /* grid-template-columns: 100px 100px 100px; */
+    /* grid-template-columns: repeat(2,1fr); */
+     grid-template-columns: 50% 50%;
+     grid-gap: 10%;
+     background-color: pink;
+     padding: 10px;
+
+}

@@ -1,0 +1,10 @@
+.box{
+    height: 100px;
+    weight: 100px;
+    border-radius: 50%;
+    background-color: blanchedalmond;
+   /* position:fixed */
+   /* position:relative; */
+   /* position sticky; */
+    top: 100px;
+}

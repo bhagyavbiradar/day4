@@ -1,0 +1,41 @@
+.container{
+    display: flex;
+    /* flex-direction: column; */
+    /* flex-direction: column reverse; */
+    /* flex-direction: row-reverse; */
+    /* justify-content: start; */
+    /* justify-content: end; */
+    /* justify-content: space-between; */
+    /* justify-content: space-around; */
+    /* justify-content: space-evenly; */
+    border:10px solid black;
+    height:50vh;
+    align-items: center;
+}
+.box{
+    width: 200px;
+    height: 200px;
+    font-size:8cm;
+    text-align: center;
+    border-radius: 50px;
+}
+#box1{
+    background-color: red;
+}
+#box2{
+    order: -1;
+    background-color: yellow;
+}
+#box3{
+    background-color: lavender;
+}
+#box4{
+    background-color: lightgoldenrodyellow;
+}
+.boxmodal{
+    width: 200px;
+    height: 200px;
+    border: 10px solid black;
+    margin: 20px;
+    padding: 
+}

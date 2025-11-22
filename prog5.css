@@ -1,0 +1,16 @@
+.box{
+    height:500px;
+    width:300px;
+    background-color: darksalmon;
+    transition: all 5s;
+    background-image: url("image copy.png");
+    background-size: cover;
+}
+.box:hover{
+    height: 500px;
+    width: 200px;
+    background-color: cadetblue;
+    border-radius: 10%;
+    background-image: url("image.png");
+    background-size: cover;
+}
